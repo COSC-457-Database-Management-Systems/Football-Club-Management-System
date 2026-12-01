@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SwingApp",
+      "request": "launch",
+      "mainClass": "fcms.ui.SwingApp",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

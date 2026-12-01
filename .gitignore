@@ -1,0 +1,7 @@
+.DS_Store
+db.properties
+out/
+bin/
+
+# Source data (Kaggle). Not redistributed; seed.sql is generated from it.
+players_data_light-2026_2027.csv
